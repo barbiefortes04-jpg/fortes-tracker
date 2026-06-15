@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "354850656385",
+    "project_id": "fortes-ite124",
+    "storage_bucket": "fortes-ite124.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354850656385:android:18a993779324cf0930fd80",
+        "android_client_info": {
+          "package_name": "com.fortes.student_expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVAy0H2SQj2Djj1jfWentPSUAgEG8EOCc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
